@@ -1,0 +1,5 @@
+tornado>=6.3.0
+jsbeautifier>=1.14.9
+netaddr>=0.10.1
+pycurl>=7.45.2
+beautifulsoup4>=4.12.2
